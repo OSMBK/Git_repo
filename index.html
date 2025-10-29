@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Technova - Suivi GPS</title>
+  <link rel="stylesheet" href="Styles/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2><i class="fa-solid fa-bolt"></i> Tech Nova</h2>
+    <nav>
+      <ul>
+        <li><a href="Tbord.html"><i class="fa-solid fa-chart-line"></i> </a></li>
+        <li><a href="#"><i class="fa-solid fa-location-dot"></i> </a></li>
+        <li><a href="Add.html"><i class="fa-solid fa-circle-plus"></i> </a></li>
+        <li><a href="Appl.html"><i class="fa-brands fa-android"></i> </a></li>
+        <li><a href="Param.html"><i class="fa-solid fa-gear"></i> </a></li>
+        <li><a href="Remove.html"><i class="fa-solid fa-trash-can"></i> </a></li>
+      </ul>
+    </nav>
+  </aside>
+      
+
+  <!-- Main content -->
+  <main class="main-content">
+    <!-- Header -->
+    <header>
+      <h1><i class="fa-solid fa-location-dot"></i> Suivi GPS des équipements sensibles</h1>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+      <!-- Carte -->
+      <div id="map"></div>
+
+      <!-- Equipements -->
+      <div class="equipments">
+        <h3><i class="fa-solid fa-list"></i> Équipements</h3>
+        <ul id="equip-list">
+          <li>Chargement...</li>
+        </ul>
+        <div class="actions">
+          <div>
+            <a  class="btn add" href="Add.html"><i class="fa-solid fa-circle-plus"></i> Ajouter</a>
+          </div>
+          <div>
+            <a  class="btn remove" href="Remove.html"><i class="fa-solid fa-circle-plus"></i> Supprimer</a> 
+          </div>
+           
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script/map.js"></script>
+</body>
+</html>
